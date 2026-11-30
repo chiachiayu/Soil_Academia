@@ -11,7 +11,7 @@ draft: false
 *馬站在雨中，雨寂然地下著。馬靜靜地吃著草，尾巴、後背和鬃毛，都濕透了。他們只是繼續吃著草，吃著草。 — 擷取自三好達治的《大阿蘇》*
 
 <figure>
-  <img src="/images/2026Aso/web/IMG_3840.JPG" alt="" class="mx-auto max-w-xl rounded-lg" fetchpriority="high" decoding="async" />
+  <img src="/images/2026Aso/IMG_3840.JPG" alt="" class="mx-auto max-w-xl rounded-lg" fetchpriority="high" decoding="async" />
   <figcaption>
   在熊本市區的東海大學校區中，土壤科學家及研究生挖出一個深達三公尺的土坑，展示深厚的熊本地區火山噴發歷史。
   </figcaption>

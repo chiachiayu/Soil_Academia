@@ -150,7 +150,7 @@ draft: false
 </section>
 
 <figure>
-  <img src="/images/2026Aso/web/IMG_3734.JPG" alt="" class="mx-auto max-w-xl rounded-lg" loading="lazy" decoding="async" />
+  <img src="/images/2026Aso/IMG_3734.JPG" alt="" class="mx-auto max-w-xl rounded-lg" loading="lazy" decoding="async" />
   <figcaption>
   大家一起在寒冷的天氣中，享受阿蘇火山博物館旁賣的霜淇淋。據說是全日本最好吃的牛奶霜淇淋。
   </figcaption>

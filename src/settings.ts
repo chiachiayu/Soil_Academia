@@ -1,7 +1,7 @@
 export const profile = {
 	fullName: 'Chia-Yu Yang',
     title_name: '', // e.g., Dr., Prof., etc.
-	title: 'Postdoctoral Researcher',
+	title: 'Soil Scientist',
 	institute: 'Kyoto Prefectural University',
 	author_name: 'Yang,C.Y.', // Author name to be highlighted in the papers section
 	research_areas: [ { title: 'Pedology', description: 'Soil morphology and classification', field: 'soil chemistry' },

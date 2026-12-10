@@ -46,9 +46,9 @@ const { title, description, image } = Astro.props
 <meta property='twitter:image' content={new URL(image, Astro.url)} />
 
 <!-- Theme bootstrap: set data-theme before paint & wire toggles -->
-<script is:inline>
-  const LIGHT = {JSON.stringify(template.lightTheme)};
-  const DARK = {JSON.stringify(template.darkTheme)};
+<script define:vars={{ lightTheme: template.lightTheme, darkTheme: template.darkTheme }}>
+  const LIGHT = lightTheme;
+  const DARK = darkTheme;
   const KEY = 'theme';
 
   const setTheme = (value) => {

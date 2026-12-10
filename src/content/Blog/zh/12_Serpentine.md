@@ -3,7 +3,7 @@ title: "山林之下的超基性岩：加拿大卑詩省的三種地景"
 description: "從濕潤森林到乾冷山地，看看超基性土壤研究背後的地質環境。"
 publishedAt: "2026-12-10"
 lang: zh
-category: "研究札記"
+category: "札記"
 tags: ["Pedology", "Geology", "UltramaficSoils", "Landscape"]
 draft: true
 ---

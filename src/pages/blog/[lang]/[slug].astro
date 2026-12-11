@@ -3,7 +3,7 @@ import Layout from '@/layouts/Layout.astro'
 import { getCollection, render } from 'astro:content'
 
 export async function getStaticPaths() {
-	const blogEntries = await getCollection('blog')
+	const blogEntries = await getCollection('blog', ({ data }) => !data.draft)
 
 	return blogEntries.map(post => ({
 		params: { lang: post.id.split('/')[0], slug: post.id.split('/')[1] },

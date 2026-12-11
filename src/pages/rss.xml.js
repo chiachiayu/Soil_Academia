@@ -3,7 +3,7 @@ import { seo } from "../settings";
 import { getCollection } from "astro:content";
 
 export async function GET(context) {
-    const blog = await getCollection("blog");
+    const blog = await getCollection("blog", ({ data }) => !data.draft);
     return rss({
         // `<title>` field in output xml
         title: seo.default_title,
